@@ -214,9 +214,10 @@ with st.sidebar:
     st.markdown("---")
     st.markdown("**Team MediTour AI**")
     st.write("Mohammad Adnan")
-    st.write("Zainab")
-    st.write("Shafay")
-    st.write("Rubaisha")
+    st.write("Zainab Malik")
+    st.write("Shafay Mansoor")
+    st.write("Rubaisha Gul")
+    st.write("Kashif Khan")
 
 if generate:
     st.session_state.result = f"""
@@ -243,6 +244,7 @@ Patients are strongly advised to consult licensed healthcare professionals and v
 st.markdown("""
 <div class="footer">
 MediTour AI • NCEAC-HEC Cohort 2 Hackathon <br>
-Built by Team MediTour AI — Mohammad Adnan, Zainab, Shafay, Rubaisha
+Built by Team MediTour AI — Mohammad Adnan, Zainab Malik, Shafay Mansoor, Rubaisha Gul, Kashif Khan
 </div>
+
 """, unsafe_allow_html=True)
